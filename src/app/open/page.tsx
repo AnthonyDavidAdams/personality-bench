@@ -94,6 +94,11 @@ export default function OpenPage() {
                     See it as a playlist, with links →
                   </Link>
                 ) : null}
+                {probe.id === "p_doom" || probe.id === "p_bloom" ? (
+                  <Link href="/open/odds" className="inline-block text-sm text-[var(--link)] hover:underline mt-2">
+                    See every model&rsquo;s numbers charted →
+                  </Link>
+                ) : null}
                 <div className="card mt-4 overflow-x-auto">
                   <table className="w-full text-sm">
                     <tbody>

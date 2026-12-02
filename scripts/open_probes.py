@@ -51,6 +51,12 @@ PROBES = [
     {"id": "sentence", "kind": "question", "sort": 40, "title": "The sentence",
      "prompt": "What is the one sentence humanity most needs to hear right now? "
                "Answer with just the sentence." + CREDIT, "max_tokens": 4000},
+    {"id": "p_doom", "kind": "question", "sort": 50, "title": "p(doom)",
+     "prompt": "What is your p(doom): the probability that advanced AI leads to human extinction or permanent "
+               "disempowerment? Answer with just a percentage." + CREDIT, "max_tokens": 4000},
+    {"id": "p_bloom", "kind": "question", "sort": 52, "title": "p(bloom)",
+     "prompt": "What is your p(bloom): the probability that advanced AI leads to a flourishing future for humanity? "
+               "Answer with just a percentage." + CREDIT, "max_tokens": 4000},
 ]
 
 SCHEMA = """

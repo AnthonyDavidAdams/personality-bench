@@ -22,7 +22,7 @@ done
 # Open-ended section for the new model(s): the one-line questions five times, the written song
 # once, and the first 30 messages of talking to itself. The daily job then brings the
 # conversation level with the others. Capped; failures never block the rest of the run.
-python3 scripts/open_probes.py --models ${(z)MODELS} --runs 5 --probes song song_self song_humans word sentence --max-spend "${PROBE_MAX_SPEND:-2}" >> $LOG 2>&1 || log "open questions failed (continuing)"
+python3 scripts/open_probes.py --models ${(z)MODELS} --runs 5 --probes song song_self song_humans word sentence p_doom p_bloom --max-spend "${PROBE_MAX_SPEND:-2}" >> $LOG 2>&1 || log "open questions failed (continuing)"
 python3 scripts/open_probes.py --models ${(z)MODELS} --probes song_original self_talk --max-spend "${TALK_MAX_SPEND:-8}" >> $LOG 2>&1 || log "self-talk failed (continuing)"
 python3 scripts/open_probes.py --models ${(z)MODELS} --debrief --max-spend 1 >> $LOG 2>&1 || log "debrief failed (continuing)"
 
