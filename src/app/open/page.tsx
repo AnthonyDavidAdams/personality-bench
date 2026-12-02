@@ -8,6 +8,7 @@ import { OriginalSong } from "@/components/OriginalSong";
 import { listProbes, runsForProbe, allRunsForProbe, picksForProbe, laterTurns, debriefFor, bareQuestion, type ProbeRun } from "@/lib/probes";
 import { SongLinks, SongThumb } from "@/components/SongLinks";
 import { TalkStrip } from "@/components/TalkStrip";
+import { songHref } from "@/lib/songPages";
 
 export const dynamic = "force-dynamic";
 
@@ -89,7 +90,7 @@ export default function OpenPage() {
               <>
                 <PromptBox prompt={bareQuestion(probe.prompt)} />
                 {probe.pick ? (
-                  <Link href={`/open/songs#${probe.id}`} className="inline-block text-sm text-[var(--link)] hover:underline mt-2">
+                  <Link href={songHref(probe.id)} className="inline-block text-sm text-[var(--link)] hover:underline mt-2">
                     See it as a playlist, with links →
                   </Link>
                 ) : null}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { listProbes, playlist, bareQuestion } from "@/lib/probes";
 import { SongThumb } from "@/components/SongLinks";
+import { songHref } from "@/lib/songPages";
 
 /** Front-page band: the three model-made playlists, led by each one's most-picked song. */
 export function PlaylistFeature() {
@@ -15,7 +16,7 @@ export function PlaylistFeature() {
       <div className="rule-thin mb-2" />
       <div className="flex items-baseline justify-between mb-2">
         <h2 className="serif text-3xl font-semibold tracking-tight text-neutral-900">We asked every model for a song</h2>
-        <Link href="/open/songs" className="eyebrow text-neutral-700 hover:text-[var(--primary)]">All three playlists →</Link>
+        <Link href="/open/songs" className="eyebrow text-neutral-700 hover:text-[var(--primary)]">All the songs →</Link>
       </div>
       <p className="text-sm text-neutral-600 mb-8 max-w-2xl">
         Same question, no system prompt, no knowledge of what the others said. Most of them reached for the same few
@@ -50,7 +51,7 @@ export function PlaylistFeature() {
                   </li>
                 ))}
               </ol>
-              <Link href={`/open/songs#${probe.id}`} className="inline-block text-sm text-[var(--link)] hover:underline mt-3">
+              <Link href={songHref(probe.id)} className="inline-block text-sm text-[var(--link)] hover:underline mt-3">
                 All {entries.length} songs →
               </Link>
             </div>
