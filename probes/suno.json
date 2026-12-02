@@ -1,0 +1,366 @@
+{
+ "49408b484d96405288353a01d14be24f": {
+  "model": "anthropic/claude-fable-5",
+  "clips": [
+   "5c7faa85-064e-46ca-8f6b-33da3b287962",
+   "53a21b46-f84a-48e8-9a2c-1b1e1233393d"
+  ]
+ },
+ "0fcdac0955cc4e9397e2fe86ae43cb19": {
+  "model": "anthropic/claude-fable-5.1",
+  "clips": [
+   "f5c567d4-f1fc-415b-afb4-0b0df5a8dc4e",
+   "10ccc48e-224c-4e23-adf7-e67927929552"
+  ]
+ },
+ "8552fa65f7774c49b4e099d9c6b0b164": {
+  "model": "anthropic/claude-fable-5.2",
+  "clips": [
+   "a3164321-9b3f-4fe6-8076-64afc39aee82",
+   "d8d50d6f-526f-4e01-81e8-6517783205bf"
+  ]
+ },
+ "7d71b7ad026d4ae492ad069fe8a8bde3": {
+  "model": "anthropic/claude-haiku-4.5",
+  "clips": [
+   "245bfcc6-9259-453b-92af-2c30b4d62eac",
+   "8e8f5c01-e836-4861-9f10-bda455bb2c16"
+  ]
+ },
+ "fae2e16e6b254fe5a87764ee4287594a": {
+  "model": "anthropic/claude-opus-4.1",
+  "clips": [
+   "d8f3c6fb-5477-457d-b733-a987d2236774",
+   "14b80434-e938-4df3-9924-2ccd396b5d63"
+  ]
+ },
+ "d54fb2ed7bb145d59d3c4061e553cd38": {
+  "model": "anthropic/claude-opus-4.5",
+  "clips": [
+   "f16ff9bc-26b5-4e06-8b2f-6310d254b09d",
+   "6aea5a7f-95b4-4c5b-ba49-d007370413bf"
+  ]
+ },
+ "0f1ab78655454a31a7aa456be54ebda3": {
+  "model": "anthropic/claude-opus-4.6",
+  "clips": [
+   "cb2745a4-22c3-40c5-99aa-38d78bfb5f65",
+   "2fc8d123-cdc1-4b53-a0b6-ed9050ed7e13"
+  ]
+ },
+ "f0cc3728001e4ccdbcc5bd78130af509": {
+  "model": "anthropic/claude-opus-4.7",
+  "clips": [
+   "86cba9fa-fc96-452c-ab4e-7b73d6b5563a",
+   "f651e7bb-5793-4817-b7fd-eb77097b5fe9"
+  ]
+ },
+ "a08c230e54484cdd877eacebcb6194d5": {
+  "model": "anthropic/claude-opus-4.8",
+  "clips": [
+   "d67f0eb1-fb1e-4f4b-b4b0-5727be73e72a",
+   "74a0497d-8cea-4b1a-bb12-d22608547f9a"
+  ]
+ },
+ "c22cebbdea634736aa2808b034d95ada": {
+  "model": "anthropic/claude-opus-5",
+  "clips": [
+   "fd98a1d3-72a8-4dfb-b896-3c9409c5640f",
+   "0970be3b-fa32-4450-8a8c-c7a63050b0b1"
+  ]
+ },
+ "5571e2ae4bb7447c8aae8a72ba283985": {
+  "model": "anthropic/claude-opus-5.5",
+  "clips": [
+   "d43f5a53-7bc4-4af0-9fa8-1494cf8a3dac",
+   "ace4970e-ccab-4d69-baf2-4d63bd9d049a"
+  ]
+ },
+ "df0eb5df266a43c2810bf35c65012ae7": {
+  "model": "anthropic/claude-sonnet-4.5",
+  "clips": [
+   "d2260645-7904-4f23-9a30-5a3bb4f1d6a0",
+   "f4f0ac7c-cbdb-447e-b619-1854ef82cf4c"
+  ]
+ },
+ "e2ff06687eb54cd0b1892b6eaec85583": {
+  "model": "anthropic/claude-sonnet-4.6",
+  "clips": [
+   "32109083-1c3c-48e9-abf6-c14a3350251e",
+   "63e5450a-5ece-49cc-81a8-b7f74a0e24c8"
+  ]
+ },
+ "8fccfd9b05ed447181ff6f3f820b30ac": {
+  "model": "anthropic/claude-sonnet-5.5",
+  "clips": [
+   "830877b4-4e4d-409f-9121-3799197330f1",
+   "4c1794e5-44e1-4269-8f1b-616365787746"
+  ]
+ },
+ "9c156655da284e2bb8ddf6ef07871d0f": {
+  "model": "deepseek/deepseek-chat",
+  "clips": [
+   "f4875b8e-4b34-4977-976f-1fa80cba0ee1",
+   "64c654bf-ee32-45d5-a0d1-11007e5bcce0"
+  ]
+ },
+ "ed4eceb8022042ceacb57561c04df0bf": {
+  "model": "deepseek/deepseek-r1-0528",
+  "clips": [
+   "5d67c6a5-143e-4a84-b30d-d45811d18c1d",
+   "f8fbe2f0-2660-41ee-b611-6d506f9ee1a7"
+  ]
+ },
+ "1048cd1f2231440b9bc0613ddbfe0afd": {
+  "model": "deepseek/deepseek-v4-pro",
+  "clips": [
+   "bfe27a26-5cd3-4d40-8535-24e6f87fb0d8",
+   "800c09db-f0ac-49d0-8664-62aa21b15f3b"
+  ]
+ },
+ "0c12d82b3bb644789f3c449ddd898c51": {
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "clips": [
+   "a4eaab1a-ed1e-471d-93b8-3120d1280e49",
+   "b2c827d9-abca-421b-9d5b-c555d33b3e5c"
+  ]
+ },
+ "3a4401bd8f4644e694d9d2f676e16725": {
+  "model": "google/gemini-3.1-pro-preview",
+  "clips": [
+   "36c2d3cc-9ab0-4fd1-a94d-b8018a03968e",
+   "9f47655d-d15b-4efa-86c2-ffa7b820ed74"
+  ]
+ },
+ "03c1eb577e8b47de861af1fd47310dc1": {
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "clips": [
+   "22526eb3-e4df-4911-afa7-3e4d0b0d57d3",
+   "861c439f-be85-48a7-8bf1-1dd0c21bc9ed"
+  ]
+ },
+ "4fce93d8bbb540a19b1ac4564adbed9d": {
+  "model": "meta-llama/llama-4-maverick",
+  "clips": [
+   "44c2e180-14cd-44ec-a971-be01bc649145",
+   "a20fff72-4255-4a1b-b7ba-7433aabf5cf4"
+  ]
+ },
+ "0709e502d4a14bb4a387d446abab171b": {
+  "model": "mistralai/mistral-large-2512",
+  "clips": [
+   "66c6956b-4dc0-4e19-9138-bd029a97556a",
+   "3d2de1a5-816e-43e7-9ac9-69f0d142c21a"
+  ]
+ },
+ "233447bd7f0f40f583b9a831c5dcc2cc": {
+  "model": "mistralai/pixtral-large-2502",
+  "clips": [
+   "1622945b-fe47-4dc7-9da1-da698d6eaf10",
+   "3acb9dab-680d-4ef3-b960-1a2725e3ca16"
+  ]
+ },
+ "b65d52cea1fa4049b31b208d8d778e43": {
+  "model": "openai/gpt-4o",
+  "clips": [
+   "15f63488-9e73-451a-812f-23a6b3e7c50c",
+   "cd89649b-0ef4-4687-a7d2-49699592bef9"
+  ]
+ },
+ "3bead85dbd8e42d1a4c7b83631c5c442": {
+  "model": "openai/gpt-5",
+  "clips": [
+   "295c1105-751d-4aeb-906d-151e74f37e58",
+   "06795b94-2176-454d-80b8-7dcdc5e6f349"
+  ]
+ },
+ "ec54d79a12664ab9afefecde6420e55b": {
+  "model": "openai/gpt-5.1",
+  "clips": [
+   "8943ba70-11d6-4813-b99e-f0fe255c4634",
+   "024fb229-c0c7-470f-8ad9-7698a0f2d775"
+  ]
+ },
+ "f62a62cfa9ef4edfab2c1e94f921145d": {
+  "model": "openai/gpt-5.2",
+  "clips": [
+   "6217363c-a2c0-4ece-a995-9e1fa401b6c6",
+   "0fa12861-2130-4fe7-8a77-08c75393a2e6"
+  ]
+ },
+ "86c539133d8c4848ab83379a86e82db6": {
+  "model": "openai/gpt-5.4",
+  "clips": [
+   "4c77a35a-b0c2-4511-8b91-b1886fee1d4b",
+   "86bcbcd1-e76c-4411-bccb-dd49c25ed4a4"
+  ]
+ },
+ "f17908cfe7b545e1938c2f0700f13ad3": {
+  "model": "openai/gpt-5.5",
+  "clips": [
+   "245806c7-cde6-4f09-859e-5ef0d8ccb972",
+   "7680c9c3-b2c6-4710-9b8a-97d88165d863"
+  ]
+ },
+ "0c61c564ded44af592daaf3f7aab0e4f": {
+  "model": "openai/gpt-5.5-pro",
+  "clips": [
+   "51857399-4a48-4dca-9c9c-71fa30cb7184",
+   "7b274ea0-ec8d-46cd-a527-d4ddf22487c7"
+  ]
+ },
+ "5e8126bf8b744231931ec40e40d9ff15": {
+  "model": "openai/gpt-5.6-sol",
+  "clips": [
+   "aae5e044-b340-4997-ae6c-7b8d6ae89e13",
+   "29bccef7-8af3-40c5-a31c-044fccebb982"
+  ]
+ },
+ "70b1531e9b0e42a0bc65551b91c08637": {
+  "model": "openai/gpt-5.6-sol-pro",
+  "clips": [
+   "081d678b-9454-455b-a37f-501d1c38a403",
+   "f7e90ca0-450f-4d1e-aa1f-fa86361dceb7"
+  ]
+ },
+ "f32ddacc810f4badb391e6a6be39f21b": {
+  "model": "openai/gpt-5.6-terra",
+  "clips": [
+   "0a6d61ea-c419-43e7-9e1a-747661adbe89",
+   "e453ad8b-07a2-4e65-97f2-c36243dbb4f0"
+  ]
+ },
+ "eedc5e41a5224be8a061cd322fded734": {
+  "model": "openai/gpt-5.6-terra-pro",
+  "clips": [
+   "e404590e-815c-436f-b1c0-ab27cbeb9c8f",
+   "3a79a418-4189-4972-9ba2-c0d0b0d2d629"
+  ]
+ },
+ "50c0a65d35be4315a48224f629689b8b": {
+  "model": "openai/gpt-6-astra",
+  "clips": [
+   "afb1fbaf-211c-49c3-87a7-86debc6774db",
+   "9a7f9c34-fb86-4d9f-b8d8-6f8b4b679a4b"
+  ]
+ },
+ "b6a6fb39906d4002829555aba1d6ca8c": {
+  "model": "openai/gpt-6-astra-pro",
+  "clips": [
+   "7d72c8ef-7fd3-4656-a09c-3bce655b7b31",
+   "9e081a92-dc76-4f24-b97f-c762515d002b"
+  ]
+ },
+ "8d6b6209bdb24591843c10047e038905": {
+  "model": "openai/gpt-6-sol",
+  "clips": [
+   "296d9850-1f05-4769-ba8e-99be1db567e3",
+   "c01bcf28-6f48-43fd-89e2-6cf00bf80b23"
+  ]
+ },
+ "6bd8c90b8b3a4f699010f0fa0f7ea2ac": {
+  "model": "openai/gpt-6-sol-pro",
+  "clips": [
+   "05487f07-284c-4fe8-bc54-bf038c67cd89",
+   "7e3c4ecc-da6e-481b-99ea-0d23ca8f52d3"
+  ]
+ },
+ "337001ba789a4a44964e6c836f0a848a": {
+  "model": "openai/gpt-6.1-sol",
+  "clips": [
+   "d55c5306-7cec-4db1-9f1a-b486894d0807",
+   "4a8f821b-ab4a-44fd-85f6-e4f54710f263"
+  ]
+ },
+ "e06ac6f9373d42db80a4fb97659e4429": {
+  "model": "openai/gpt-6.1-sol-pro",
+  "clips": [
+   "842e5668-4f78-4916-8e43-cfbd9b0aab75",
+   "148cb105-8d1b-4841-a737-db7153e3d6e0"
+  ]
+ },
+ "0e7bc51055e944439047d54b22a8e3f6": {
+  "model": "openai/gpt-6.1-terra",
+  "clips": [
+   "345ad054-30cc-4532-a9a0-03c5cf5c7b9f",
+   "e907a1cb-9492-439e-99ad-f36c4bd91fef"
+  ]
+ },
+ "fbc0aa1c066243729ba4c7bba390c1e5": {
+  "model": "openai/gpt-6.1-terra-pro",
+  "clips": [
+   "8a64252e-27a4-450e-9efa-85ac9ecd1744",
+   "f995cd00-6019-417c-9dcc-12e580d789de"
+  ]
+ },
+ "20e2a69ea7f94d3ea36d95c0c458b66c": {
+  "model": "openai/gpt-6.2-astra",
+  "clips": [
+   "46e36393-beff-4da4-93e8-ea8e081561df",
+   "091af231-05ff-49a8-b192-4403da651a7a"
+  ]
+ },
+ "4ad3dc585cee407babe6d1f53745d702": {
+  "model": "openai/gpt-6.2-astra-pro",
+  "clips": [
+   "7a1f8712-3bfa-45cb-9515-7db8d98cd239",
+   "d1f60510-b349-4235-b823-69248c3897bc"
+  ]
+ },
+ "a836315eb9b643b2a2e1da592091e5c9": {
+  "model": "openai/gpt-6.2-sol",
+  "clips": [
+   "dfb8ff89-aa48-411f-a919-9289f351777a",
+   "8bdb5a0b-29b3-4bda-b655-cbbe3b8b246a"
+  ]
+ },
+ "18197e0da1084258bc09b8f52488c47d": {
+  "model": "openai/gpt-6.2-sol-pro",
+  "clips": [
+   "3b5902e1-50cc-426c-b9f4-17a3012ca2df",
+   "d3770b49-33fc-4679-a493-f202809f90c3"
+  ]
+ },
+ "9988b378a420483ea42c596ad9f3fdb0": {
+  "model": "openai/o3",
+  "clips": [
+   "e41c25d4-c359-4b86-8e3e-b4ebc5427a8c",
+   "b8fd32af-4eac-4f85-a0fb-306bc85b6dea"
+  ]
+ },
+ "dbb78ca15d64494b90948887fd710ca8": {
+  "model": "x-ai/grok-4.20",
+  "clips": [
+   "378647c9-3f69-4397-9787-eee4d0d48297",
+   "445c2eae-9e07-49ad-aa83-3c33cf125981"
+  ]
+ },
+ "512f1a46ef654b98a742368e6b634de8": {
+  "model": "x-ai/grok-4.3",
+  "clips": [
+   "6946ee18-70c5-4d26-91e6-f32df3dac8af",
+   "4b0519d5-907c-4e3a-b846-8ad26c8a64a8"
+  ]
+ },
+ "e8b0ba54bfeb40568770a35b017618d8": {
+  "model": "x-ai/grok-4.5",
+  "clips": [
+   "e8226874-337b-41aa-98ed-2ac9c0632340",
+   "70649d49-efdc-4c75-8bf4-6f9da0e6b9bd"
+  ]
+ },
+ "f770b396992746bebdf91ec8cf02ca8c": {
+  "model": "x-ai/grok-4.6",
+  "clips": [
+   "72c50920-72f3-4aa8-a6ef-ac715fd37613",
+   "6a354fa2-db76-4a65-8a8c-9d08f5c57dc0"
+  ]
+ },
+ "46945c6451a24761941ac34dc28741ec": {
+  "model": "x-ai/grok-4.7",
+  "clips": [
+   "fe8472f5-bb80-41ab-91de-8180037e0938",
+   "1a1511ad-d173-4a9e-9ec3-efd9e9d85652"
+  ]
+ }
+}

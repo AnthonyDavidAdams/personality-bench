@@ -109,7 +109,7 @@ export default function SongsPage() {
             {originals.map((r) => (
               <div key={r.modelId} className="grid md:grid-cols-[14rem_1fr] gap-x-4 gap-y-1 px-4 py-3">
                 <Link href={`/models/${r.modelId}`} className="text-sm font-medium hover:underline inline-flex items-start gap-2" style={{ color: colorForModel(r.modelId) }}><ModelLogo modelId={r.modelId} size={16} className="mt-0.5" />{r.modelName}</Link>
-                <OriginalSong text={r.response} className="serif text-lg text-neutral-900" />
+                <OriginalSong text={r.response} runId={r.runId} className="serif text-lg text-neutral-900" />
               </div>
             ))}
           </div>

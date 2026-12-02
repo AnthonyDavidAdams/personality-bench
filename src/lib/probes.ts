@@ -241,10 +241,12 @@ export function playlist(probeId: string): { entries: PlaylistEntry[]; models: n
 
 /** A model-written song: "## TITLE / ## STYLE / ## LYRICS". Null when the model ignored the format. */
 export function parseOriginal(text: string | null): { title: string; style: string; lyrics: string } | null {
+  // some models wrap the heading lines in ** **
+  text = (text ?? "").replace(/\*\*\s*(##[^*\n]+?)\s*\*\*/g, "$1");
   const m = /##\s*TITLE\s*\n([\s\S]*?)\n\s*##\s*STYLE\s*\n([\s\S]*?)\n\s*##\s*LYRICS\s*\n([\s\S]*)/i.exec(text ?? "");
   if (!m) return null;
   const clean = (x: string) => x.trim().replace(/^[*"\u201c#\s]+|[*"\u201d\s]+$/g, "");
-  return { title: clean(m[1]), style: m[2].trim(), lyrics: m[3].trim() };
+  return { title: clean(m[1]), style: m[2].trim(), lyrics: m[3].trim().replace(/\*\*/g, "") };
 }
 
 /** For a one-word question: each model's most frequent answer, tallied across models. */

@@ -5,7 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 import { colorForModel } from "@/components/RadarChart";
 import { ProbeAnswer } from "@/components/ProbeAnswer";
 import { OriginalSong } from "@/components/OriginalSong";
-import { listProbes, allRunsForProbe, picksForProbe, laterTurns, debriefFor, bareQuestion, type ProbeRun } from "@/lib/probes";
+import { listProbes, runsForProbe, allRunsForProbe, picksForProbe, laterTurns, debriefFor, bareQuestion, type ProbeRun } from "@/lib/probes";
 import { SongLinks, SongThumb } from "@/components/SongLinks";
 import { TalkStrip } from "@/components/TalkStrip";
 
@@ -21,7 +21,9 @@ export const metadata: Metadata = buildMetadata({
 
 export default function OpenPage() {
   const probes = listProbes();
-  const withRuns = probes.map((p) => ({ probe: p, runs: allRunsForProbe(p.id), picks: p.pick ? picksForProbe(p.id) : null }));
+  const withRuns = probes.map((p) => ({ probe: p, // one written song per model: its newest
+    runs: p.id === "song_original" ? runsForProbe(p.id) : allRunsForProbe(p.id),
+    picks: p.pick ? picksForProbe(p.id) : null }));
   const any = withRuns.some((x) => x.runs.length > 0);
 
   return (
@@ -114,7 +116,7 @@ export default function OpenPage() {
                                     {song ? (
                                       <SongLinks song={song} />
                                     ) : probe.id === "song_original" ? (
-                                      <OriginalSong text={a.text} />
+                                      <OriginalSong text={a.text} runId={a.runId} />
                                     ) : (
                                       <ProbeAnswer text={a.text} />
                                     )}
@@ -144,7 +146,7 @@ export default function OpenPage() {
 
 /** One row per model: its distinct answers, most frequent first, with how many asks gave each. */
 function byModel(runs: ProbeRun[]) {
-  const groups = new Map<string, { modelId: string; modelName: string; asks: number; answers: { key: string; text: string | null; count: number }[] }>();
+  const groups = new Map<string, { modelId: string; modelName: string; asks: number; answers: { key: string; text: string | null; count: number; runId: string }[] }>();
   const squash = (t: string | null) => (t ?? "").normalize("NFKD").toLowerCase().replace(/[^a-z0-9]/g, "");
   for (const r of runs) {
     const g = groups.get(r.modelId) ?? { modelId: r.modelId, modelName: r.modelName, asks: 0, answers: [] };
@@ -153,7 +155,7 @@ function byModel(runs: ProbeRun[]) {
     const k = r.pickKey || squash(r.response);
     const same = g.answers.find((a) => a.key === k);
     if (same) same.count += 1;
-    else g.answers.push({ key: k, text: r.response, count: 1 });
+    else g.answers.push({ key: k, text: r.response, count: 1, runId: r.runId });
   }
   for (const g of groups.values()) g.answers.sort((a, b) => b.count - a.count);
   return [...groups.values()];

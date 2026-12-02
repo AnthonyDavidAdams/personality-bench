@@ -221,7 +221,7 @@ export default async function ModelPage({ params }: { params: Promise<{ slug: st
                       ))}
                     </dd>
                   ) : p.id === "song_original" ? (
-                    <dd className="mt-0.5"><OriginalSong text={r.response} className="serif text-xl text-neutral-900" /></dd>
+                    <dd className="mt-0.5"><OriginalSong text={r.response} runId={r.runId} className="serif text-xl text-neutral-900" /></dd>
                   ) : (
                     <dd className="mt-0.5"><ProbeAnswer text={r.response} className="serif text-xl text-neutral-900" /></dd>
                   )}
