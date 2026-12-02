@@ -1,4 +1,5 @@
 "use client";
+import { ModelLogo } from "@/components/ModelLogo";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ZodiacIcon, ELEMENT_COLORS } from "./ZodiacIcon";
@@ -225,7 +226,8 @@ export function ModelsExplorer({ rows }: { rows: ModelExplorerRow[] }) {
                 <tr key={r.id} className="border-b border-[var(--soft)] hover:bg-[var(--soft)]">
                   <td className="py-2 pr-4 text-neutral-700 whitespace-nowrap">{r.lab}</td>
                   <td className="py-2 pr-4">
-                    <Link href={`/models/${encodeURIComponent(r.id)}`} className="text-neutral-900 hover:text-[var(--accent)]">
+                    <Link href={`/models/${encodeURIComponent(r.id)}`} className="text-neutral-900 hover:text-[var(--accent)] inline-flex items-center gap-2">
+                      <ModelLogo modelId={r.id} size={15} />
                       {r.displayName}
                     </Link>
                     <div className="text-[11px] text-neutral-500 font-mono">{r.id}</div>
@@ -261,7 +263,7 @@ export function ModelsExplorer({ rows }: { rows: ModelExplorerRow[] }) {
               className="card block p-5 hover:border-[var(--accent)] transition"
             >
               <div className="flex items-baseline justify-between gap-2">
-                <span className="serif font-semibold text-lg text-neutral-900">{r.displayName}</span>
+                <span className="serif font-semibold text-lg text-neutral-900 inline-flex items-center gap-2"><ModelLogo modelId={r.id} size={18} />{r.displayName}</span>
                 {r.zodiacSign ? (
                   <span className="flex items-center gap-1.5 text-xs text-neutral-600 shrink-0" title={`${r.zodiacBlurb ? r.zodiacBlurb + "\n\n" : ""}${ASTROLOGY_DISCLAIMER}`}>
                     <span style={{ color: ELEMENT_COLORS[r.zodiacElement ?? ""] }}>

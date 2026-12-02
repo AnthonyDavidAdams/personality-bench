@@ -277,3 +277,41 @@ export const spendLog = sqliteTable("spend_log", {
   byModel: index("spend_by_model").on(t.modelId),
   byTime: index("spend_by_time").on(t.loggedAt),
 }));
+
+/**
+ * probes / probe_runs — open-ended benchmarks with no score (self-talk, "the song humanity most
+ * needs to hear"). Written by scripts/open_probes.py, which also owns the probe definitions.
+ * kind 'question' fills response; kind 'dialogue' fills transcript_json ([{speaker, text}]).
+ */
+export const probes = sqliteTable("probes", {
+  id: text("id").primaryKey(),
+  kind: text("kind").notNull(),                      // 'question' | 'dialogue'
+  title: text("title").notNull(),
+  systemPrompt: text("system_prompt"),
+  prompt: text("prompt").notNull(),
+  turns: integer("turns"),
+  maxTokens: integer("max_tokens"),
+  sort: integer("sort").notNull().default(0),
+  note: text("note"),
+});
+
+export const probeRuns = sqliteTable("probe_runs", {
+  id: text("id").primaryKey(),
+  probeId: text("probe_id").notNull(),
+  modelId: text("model_id").notNull(),
+  status: text("status").notNull(),                  // 'completed' | 'failed'
+  response: text("response"),
+  transcriptJson: text("transcript_json"),
+  systemPrompt: text("system_prompt"),
+  prompt: text("prompt").notNull(),
+  temperature: real("temperature"),
+  promptTokens: integer("prompt_tokens").notNull().default(0),
+  completionTokens: integer("completion_tokens").notNull().default(0),
+  reasoningTokens: integer("reasoning_tokens").notNull().default(0),
+  costUsd: real("cost_usd").notNull().default(0),
+  error: text("error"),
+  createdAt: integer("created_at").notNull().default(sql`(unixepoch())`),
+}, (t) => ({
+  byModel: index("probe_runs_by_model").on(t.modelId, t.probeId),
+  byProbe: index("probe_runs_by_probe").on(t.probeId, t.status),
+}));

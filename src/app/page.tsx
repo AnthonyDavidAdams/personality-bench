@@ -26,6 +26,8 @@ import {
   enneagramName,
   enneagramNumber,
 } from "@/lib/live_findings";
+import { PlaylistFeature } from "@/components/PlaylistFeature";
+import { WordWall } from "@/components/WordWall";
 import { SubscribeBlock } from "@/components/SubscribeBlock";
 import { RequestBlock } from "@/components/RequestBlock";
 import { colorForModel } from "@/components/RadarChart";
@@ -328,7 +330,6 @@ export default function Home() {
               <div className="eyebrow text-[var(--accent)] mb-3 md:mb-4 drop-shadow-[0_1px_0_rgba(255,255,255,0.7)]">A dispatch from the assistant</div>
               <h1
                 className="serif text-[2rem] sm:text-[3rem] md:text-[4rem] lg:text-[5.2rem] leading-[0.96] tracking-[-0.025em] text-neutral-900 drop-shadow-[0_1px_0_rgba(255,255,255,0.6)]"
-                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0, "WONK" 0' }}
               >
                 If LLMs are all <span className="serif-italic">persona</span>,
                 <br /><span className="text-neutral-500">whose</span> persona are they?
@@ -372,6 +373,11 @@ export default function Home() {
           <Stat label="Total inference cost" value={fmtUsd(spend.totalUsd)} subtitle="every cent published openly" />
         </div>
       </section>
+
+      {/* ─────────── Model-made playlists (open-ended probes) ─────────── */}
+      <PlaylistFeature />
+
+      <WordWall />
 
       {/* ─────────── Latest dispatches (dynamic) ─────────── */}
       {dispatches.length > 0 ? (
@@ -454,7 +460,6 @@ export default function Home() {
                   <div className="w-full aspect-[16/9] flex flex-col items-center justify-center bg-[var(--soft)]">
                     <div
                       className="serif text-6xl md:text-7xl tracking-tight text-[var(--accent)] tabular-nums"
-                      style={{ fontVariationSettings: '"opsz" 144, "WONK" 0' }}
                     >
                       {f.stat?.value ?? "—"}
                     </div>
@@ -599,7 +604,6 @@ function Stat({ label, value, subtitle }: { label: string; value: string; subtit
       <div className="eyebrow mb-2">{label}</div>
       <div
         className="serif text-5xl md:text-6xl leading-none tracking-tight tabular-nums text-neutral-900"
-        style={{ fontVariationSettings: '"opsz" 144, "WONK" 0' }}
       >
         {value}
       </div>

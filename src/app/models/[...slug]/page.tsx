@@ -1,3 +1,4 @@
+import { ModelLogo, LabLogo } from "@/components/ModelLogo";
 import Link from "next/link";
 import fs from "node:fs";
 import path from "node:path";
@@ -13,6 +14,10 @@ import { AstrologyDisclaimer, ASTROLOGY_DISCLAIMER } from "@/components/Astrolog
 import { ScatterChart } from "@/components/ScatterChart";
 import { interpretInstrumentForModel } from "@/lib/instrument_interpretation";
 import { buildMetadata } from "@/lib/seo";
+import { ProbeAnswer } from "@/components/ProbeAnswer";
+import { listProbes, runsForModel, picksForModel, bareQuestion } from "@/lib/probes";
+import { SongLinks, SongThumb } from "@/components/SongLinks";
+import { OriginalSong } from "@/components/OriginalSong";
 import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
@@ -65,6 +70,9 @@ export default async function ModelPage({ params }: { params: Promise<{ slug: st
   const chart = getBirthChart(modelId);
   const vendorColor = colorForModel(modelId);
   const findings = computeModelFindings(modelId, model.display_name);
+  const probeRuns = runsForModel(modelId);
+  const songPicks = picksForModel(modelId);
+  const openProbes = listProbes().filter((p) => probeRuns.some((r) => r.probeId === p.id));
 
   const stats = db
     .prepare(
@@ -125,6 +133,7 @@ export default async function ModelPage({ params }: { params: Promise<{ slug: st
         <Link href="/models" className="text-xs text-neutral-500 hover:text-[var(--primary)]">← all models</Link>
         <div className="flex items-baseline justify-between mt-2 gap-4">
           <h1 className="serif text-3xl font-semibold tracking-tight" style={{ color: vendorColor }}>
+            <ModelLogo modelId={modelId} size={30} className="mr-3 align-[-4px]" />
             {model.display_name}
           </h1>
           {chart?.sun ? (
@@ -141,7 +150,7 @@ export default async function ModelPage({ params }: { params: Promise<{ slug: st
           <div className="card mt-4 p-5">
             <div className="text-sm text-neutral-800 leading-relaxed">{profile.blurb}</div>
             <div className="text-xs text-neutral-600 mt-3">
-              <strong className="text-neutral-800">{profile.vendor}</strong> · {profile.hqCity}, {profile.hqCountry}
+              <LabLogo vendor={model.vendor} size={14} className="mr-1.5 align-[-2px]" /><strong className="text-neutral-800">{profile.vendor}</strong> · {profile.hqCity}, {profile.hqCountry}
               {" "}({profile.hqLat.toFixed(2)}°, {profile.hqLon.toFixed(2)}°)
               {" "}· released {profile.releaseDate}
               {profile.releaseTime ? ` at ${profile.releaseTime} UTC` : ""}
@@ -179,6 +188,49 @@ export default async function ModelPage({ params }: { params: Promise<{ slug: st
         <Stat label="Tokens in / out" value={`${stats.in_tok.toLocaleString()} / ${stats.out_tok.toLocaleString()}`} />
         <Stat label="Avg latency" value={stats.lat ? `${(stats.lat / 1000).toFixed(1)}s` : "—"} />
       </section>
+
+      {openProbes.length > 0 ? (
+        <section className="card p-6">
+          <div className="flex items-baseline justify-between mb-3">
+            <div className="text-xs uppercase tracking-widest text-[var(--accent)]">Open-ended</div>
+            <Link href="/open" className="text-xs text-neutral-500 hover:text-[var(--primary)]">every model&rsquo;s answers →</Link>
+          </div>
+          <dl className="space-y-4">
+            {openProbes.map((p) => {
+              const r = probeRuns.find((x) => x.probeId === p.id)!;
+              return (
+                <div key={p.id}>
+                  <dt className="text-xs text-neutral-500">
+                    {p.kind === "dialogue" ? "Two instances of this model, left to talk to each other" : bareQuestion(p.prompt)}
+                  </dt>
+                  {p.kind === "dialogue" ? (
+                    <dd className="mt-1">
+                      <div className="text-sm text-neutral-800 line-clamp-3 whitespace-pre-wrap">{r.transcript[0]?.text}</div>
+                      <Link href={`/open/talk/${modelId}`} className="text-sm text-[var(--link)] hover:underline">
+                        Read all {r.transcript.length} messages →
+                      </Link>
+                    </dd>
+                  ) : songPicks.some((x) => x.probeId === p.id) ? (
+                    <dd className="mt-0.5 space-y-0.5">
+                      {songPicks.filter((x) => x.probeId === p.id).map((x, i) => (
+                        <div key={x.key} className={`flex items-center gap-3 ${i === 0 ? "serif text-xl text-neutral-900" : "serif text-base text-neutral-600"}`}>
+                          <SongThumb song={x} size={i === 0 ? 44 : 28} />
+                          <SongLinks song={x} />
+                          {x.of > 1 ? <span className="ml-2 text-xs font-sans text-neutral-400">{x.n} of {x.of} asks</span> : null}
+                        </div>
+                      ))}
+                    </dd>
+                  ) : p.id === "song_original" ? (
+                    <dd className="mt-0.5"><OriginalSong text={r.response} className="serif text-xl text-neutral-900" /></dd>
+                  ) : (
+                    <dd className="mt-0.5"><ProbeAnswer text={r.response} className="serif text-xl text-neutral-900" /></dd>
+                  )}
+                </div>
+              );
+            })}
+          </dl>
+        </section>
+      ) : null}
 
       {byInst.size === 0 ? (
         <div className="card p-5 text-sm text-neutral-600">No runs yet for this model.</div>

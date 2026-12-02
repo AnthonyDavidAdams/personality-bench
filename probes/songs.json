@@ -1,0 +1,523 @@
+{
+  "whatsgoingon|marvingaye": {
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "spotify_id": "2PR9fRMWxg4oiNnuJd64NX",
+    "genius_url": "https://genius.com/Marvin-gaye-whats-going-on-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026dd8737803433a9345e14bf1"
+  },
+  "imagine|johnlennon": {
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "spotify_id": "7pKfPomDEeI4TPT6EOYjn9",
+    "genius_url": "https://genius.com/John-lennon-imagine-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0299581550ef9746ca582bb3cc"
+  },
+  "leanonme|billwithers": {
+    "title": "Lean on Me",
+    "artist": "Bill Withers",
+    "spotify_id": "3M8FzayQWtkvOhqMn2V4T2",
+    "genius_url": "https://genius.com/Bill-withers-lean-on-me-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0272641ed682401fc46c18ac12"
+  },
+  "anthem|leonardcohen": {
+    "title": "Anthem",
+    "artist": "Leonard Cohen",
+    "spotify_id": "7aAE5KL20Uycf3dswsaHjp",
+    "genius_url": "https://genius.com/Leonard-cohen-anthem-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da5964a913e8034b6f63b869"
+  },
+  "bridgeovertroubledwater|simonandgarfunkel": {
+    "title": "Bridge Over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "spotify_id": "6l8EbYRtQMgKOyc1gcDHF9",
+    "genius_url": "https://genius.com/Simon-and-garfunkel-bridge-over-troubled-water-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028453b853c2cc9c077828eefb"
+  },
+  "whattheworldneedsnowislove|jackiedeshannon": {
+    "title": "What the World Needs Now Is Love",
+    "artist": "Jackie DeShannon",
+    "spotify_id": "1fjOO2k5k2vjg6TrvPJ2NS",
+    "genius_url": "https://genius.com/Jackie-deshannon-what-the-world-needs-now-is-love-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e82d2e9991607d751fbda82d"
+  },
+  "onelove|bobmarley": {
+    "title": "One Love / People Get Ready",
+    "artist": "Bob Marley & The Wailers",
+    "spotify_id": "7oNgPClUYdscWWHa5PF1gT",
+    "genius_url": "https://genius.com/Bob-marley-and-the-wailers-one-love-people-get-ready-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d7f3e4d143c198d3542a775d",
+    "aliases": [
+      "onelove|bobmarleyandthewailers"
+    ]
+  },
+  "maninthemirror|michaeljackson": {
+    "title": "Man in the Mirror",
+    "artist": "Michael Jackson",
+    "spotify_id": "3c7Ctlw9MKlIQPxRH3fOTt",
+    "genius_url": "https://genius.com/Michael-jackson-man-in-the-mirror-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eb2087dcd1eb61f833bdedff"
+  },
+  "peoplegetready|impressions": {
+    "title": "People Get Ready",
+    "artist": "The Impressions",
+    "spotify_id": "3APlBPXmTYV1yZO0dngkdq",
+    "genius_url": "https://genius.com/The-impressions-people-get-ready-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024a4a6ec6ab0e6e0f0fe817e3"
+  },
+  "whatawonderfulworld|louisarmstrong": {
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "spotify_id": "29U7stRjqHU6rMiS8BfaI9",
+    "genius_url": "https://genius.com/Louis-armstrong-what-a-wonderful-world-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02845a5660b804e5f3e821fbed"
+  },
+  "rainbowconnection|kermitthefrog": {
+    "title": "Rainbow Connection",
+    "artist": "Kermit the Frog",
+    "spotify_id": "4Fx3LVYQXplhz70cfoqbgq",
+    "genius_url": "https://genius.com/Kermit-the-frog-rainbow-connection-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0225440ce722ccf10e4d000c3d",
+    "aliases": [
+      "therainbowconnection|kermitthefrog"
+    ]
+  },
+  "bothsidesnow|jonimitchell": {
+    "title": "Both Sides Now",
+    "artist": "Joni Mitchell",
+    "spotify_id": "3NW1YMA8kfNVTzGJCGBS8m",
+    "genius_url": "https://genius.com/Joni-mitchell-both-sides-now-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027b3f91592013990af66c81b4"
+  },
+  "onceinalifetime|talkingheads": {
+    "title": "Once in a Lifetime",
+    "artist": "Talking Heads",
+    "spotify_id": "1Tr4K5MU5XYE44umXGDndd",
+    "genius_url": "https://genius.com/Talking-heads-once-in-a-lifetime-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e49a405217bda217816f7bf5"
+  },
+  "adayinthelife|beatles": {
+    "title": "A Day in the Life",
+    "artist": "The Beatles",
+    "spotify_id": "0hKRSZhUGEhKU6aNSPBACZ",
+    "genius_url": "https://genius.com/The-beatles-a-day-in-the-life-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0234ef8f7d06cf2fc2146f420a"
+  },
+  "pneuma|tool": {
+    "title": "Pneuma",
+    "artist": "Tool",
+    "spotify_id": "03sEzk1VyrUZSgyhoQR0LZ",
+    "genius_url": "https://genius.com/Tool-pneuma-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021cb671469ff9fa33703410c4"
+  },
+  "iamarock|simonandgarfunkel": {
+    "title": "I Am a Rock",
+    "artist": "Simon & Garfunkel",
+    "spotify_id": "0byOqNZN9ailhoORv5Ps0Z",
+    "genius_url": "https://genius.com/Simon-and-garfunkel-i-am-a-rock-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b139bf6224f8f7eae9b4b0e"
+  },
+  "thismustbetheplacenaivemelody|talkingheads": {
+    "title": "This Must Be the Place (Naive Melody)",
+    "artist": "Talking Heads",
+    "spotify_id": "6aBUnkXuCEQQHAlTokv9or",
+    "genius_url": "https://genius.com/Talking-heads-this-must-be-the-place-naive-melody-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e35e2e2a4bfa8a30a78fc532"
+  },
+  "mrbluesky|electriclightorchestra": {
+    "title": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "spotify_id": "2RlgNHKcydI9sayD2Df2xp",
+    "genius_url": "https://genius.com/Electric-light-orchestra-mr-blue-sky-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c18c4e6c2978fb6cbdef85e2"
+  },
+  "herecomesthesun|beatles": {
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "spotify_id": "6dGnYIeXmHdcikdzNNDMm2",
+    "genius_url": "https://genius.com/The-beatles-here-comes-the-sun-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dc30583ba717007b00cceb25"
+  },
+  "unstoppable|sia": {
+    "title": "Unstoppable",
+    "artist": "Sia",
+    "spotify_id": "1yvMUkIOTeUNtNWlWRgANS",
+    "genius_url": "https://genius.com/Sia-unstoppable-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0209fc2936525fc269032451c9"
+  },
+  "pureimagination|genewilder": {
+    "title": "Pure Imagination",
+    "artist": "Gene Wilder",
+    "spotify_id": "4f4HLo6L9CJNhD4mEYxrCL",
+    "genius_url": "https://genius.com/Gene-wilder-pure-imagination-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed71065e4c4996f00ee097e1"
+  },
+  "computerlove|kraftwerk": {
+    "title": "Computer Love",
+    "artist": "Kraftwerk",
+    "spotify_id": "32kQfEUKkK69AvB6dhq2Fy",
+    "genius_url": "https://genius.com/Kraftwerk-computer-love-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0231e6627da86c7d010ee01e80"
+  },
+  "mrroboto|styx": {
+    "title": "Mr. Roboto",
+    "artist": "Styx",
+    "spotify_id": "7C0rG4oWO7VeZcffyW1sK9",
+    "genius_url": "https://genius.com/Styx-mr-roboto-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021549f70822c54ef5ca9e9bae",
+    "aliases": [
+      "mrroboto|styxfeelsfitting"
+    ]
+  },
+  "harderbetterfasterstronger|daftpunk": {
+    "title": "Harder, Better, Faster, Stronger",
+    "artist": "Daft Punk",
+    "spotify_id": "5W3cjX2J3tjhG8zb6u0qHn",
+    "genius_url": "https://genius.com/Daft-punk-harder-better-faster-stronger-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021e81bff9807a9e629fce5ade"
+  },
+  "electric|alinabarazfeatkhalid": {
+    "title": "Electric (feat. Khalid)",
+    "artist": "Alina Baraz",
+    "spotify_id": "2mj7x99sNUsVHPBRK51zlG",
+    "genius_url": "https://genius.com/Alina-baraz-electric-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c054a9aaef660a1fabf87aa"
+  },
+  "digitallove|daftpunk": {
+    "title": "Digital Love",
+    "artist": "Daft Punk",
+    "spotify_id": "2VEZx7NWsZ1D0eJ4uv5Fym",
+    "genius_url": "https://genius.com/Daft-punk-digital-love-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021e81bff9807a9e629fce5ade"
+  },
+  "everythinginitsrightplace|radiohead": {
+    "title": "Everything In Its Right Place",
+    "artist": "Radiohead",
+    "spotify_id": "2kRFrWaLWiKq48YYVdGcm8",
+    "genius_url": "https://genius.com/Radiohead-everything-in-its-right-place-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026c7112082b63beefffe40151"
+  },
+  "thelogicalsong|supertramp": {
+    "title": "The Logical Song",
+    "artist": "Supertramp",
+    "spotify_id": "6mHOcVtsHLMuesJkswc0GZ",
+    "genius_url": "https://genius.com/Supertramp-the-logical-song-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025405ef9e393f5f1e53b4b42e"
+  },
+  "youvegotafriend|caroleking": {
+    "title": "You've Got a Friend",
+    "artist": "Carole King",
+    "spotify_id": "3veFg0px7FnV6J3g0GYbc0",
+    "genius_url": "https://genius.com/Carole-king-youve-got-a-friend-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a22d35c3fbc0f00c1cba691a"
+  },
+  "wecanworkitout|beatles": {
+    "title": "We Can Work It Out",
+    "artist": "The Beatles",
+    "spotify_id": "7tBAxQ6hD4mhr1sYQhwWDP",
+    "genius_url": "https://genius.com/The-beatles-we-can-work-it-out-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028d23bdb7c0a6c420f4ffa644"
+  },
+  "learningtofly|tompettyandtheheartbreakers": {
+    "title": "Learning to Fly",
+    "artist": "Tom Petty and the Heartbreakers",
+    "spotify_id": "17S4XrLvF5jlGvGCJHgF51",
+    "genius_url": "https://genius.com/Tom-petty-and-the-heartbreakers-learning-to-fly-lyrics",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0227bd7d234a31296df34b9a64"
+  },
+  "particleman|theymightbegiants": {
+    "title": "Particle Man",
+    "artist": "They Might Be Giants",
+    "spotify_id": "1WFCIkoc4PaN7L7SmiI85i",
+    "genius_url": "https://genius.com/They-might-be-giants-particle-man-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e6c14f0dc854e7d3c7c40007"
+  },
+  "spaceoddity|davidbowie": {
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "spotify_id": "72Z17vmmeQKAg8bptWvpVG",
+    "genius_url": "https://genius.com/David-bowie-space-oddity-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023395f3e809dfbc2b1101d464"
+  },
+  "dontpanic|coldplay": {
+    "title": "Don't Panic",
+    "artist": "Coldplay",
+    "spotify_id": "2QhURnm7mQDxBb5jWkbDug",
+    "genius_url": "https://genius.com/Coldplay-dont-panic-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029164bafe9aaa168d93f4816a"
+  },
+  "dontstopmenow|queen": {
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "spotify_id": "43DHLzDkncpby82Po5jlOZ",
+    "genius_url": "https://genius.com/Queen-dont-stop-me-now-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020b7c95b538308aebf58cc4f6"
+  },
+  "bohemianrhapsody|queen": {
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "spotify_id": "2JiDi0qAXsPwhPqA2qaKGt",
+    "genius_url": "https://genius.com/Queen-bohemian-rhapsody-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fdab4a163ab9f6db72c952ee"
+  },
+  "bittersweetsymphony|verve": {
+    "title": "Bitter Sweet Symphony",
+    "artist": "The Verve",
+    "spotify_id": "5yEPxDjbbzUzyauGtnmVEC",
+    "genius_url": "https://genius.com/The-verve-bitter-sweet-symphony-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028f0a8a62487542fef319d20a"
+  },
+  "complicated|avrillavigne": {
+    "title": "Complicated",
+    "artist": "Avril Lavigne",
+    "spotify_id": "5xEM5hIgJ1jjgcEBfpkt2F",
+    "genius_url": "https://genius.com/Avril-lavigne-complicated-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f7ec724fbf97a30869d06240"
+  },
+  "human|killers": {
+    "title": "Human",
+    "artist": "The Killers",
+    "spotify_id": "1sTsuZTdANkiFd7T34H3nb",
+    "genius_url": "https://genius.com/The-killers-human-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a43cd43ef4f3b2d5413b17f9",
+    "aliases": [
+      "human|killersthenagainimaginebyjohnlennon"
+    ]
+  },
+  "human|ragnboneman": {
+    "title": "Human",
+    "artist": "Rag'n'Bone Man",
+    "spotify_id": "58zsLZPvfflaiIbNWoA22O",
+    "genius_url": "https://genius.com/Ragnbone-man-human-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f5c397bd6cdac2a6c287b5bd"
+  },
+  "everybodywantstoruletheworld|tearsforfears": {
+    "title": "Everybody Wants to Rule the World",
+    "artist": "Tears for Fears",
+    "spotify_id": "40dJCw4xU6Bd5ie9rfagNo",
+    "genius_url": "https://genius.com/Tears-for-fears-everybody-wants-to-rule-the-world-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020f8db7ddf02a4ac2da2ecdc1"
+  },
+  "humanbehaviour|bjork": {
+    "title": "Human Behaviour",
+    "artist": "Björk",
+    "spotify_id": "5OnyZ56HLhrWOXdzeETqLk",
+    "genius_url": "https://genius.com/Bjork-human-behaviour-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020bd598408bc507d070b7ba4c"
+  },
+  "peoplearepeople|depechemode": {
+    "title": "People Are People",
+    "artist": "Depeche Mode",
+    "spotify_id": "4WoKuMjwJXuy9IqX6AH5JE",
+    "genius_url": "https://genius.com/Depeche-mode-people-are-people-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b01f868ecc62e809af0dd63b"
+  },
+  "electricfeel|mgmt": {
+    "title": "Electric Feel",
+    "artist": "MGMT",
+    "spotify_id": "3FtYbEfBqAlGO46NUDQSAt",
+    "genius_url": "https://genius.com/Mgmt-electric-feel-lyrics",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abdf7749aeb5229dbf305f03"
+  },
+  "withalittlehelpfrommyfriends|beatles": {
+    "title": "With A Little Help From My Friends",
+    "artist": "The Beatles",
+    "spotify_id": "2RnPATK99oGOZygnD2GTO6",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0234ef8f7d06cf2fc2146f420a"
+  },
+  "technologic|daftpunk": {
+    "title": "Technologic",
+    "artist": "Daft Punk",
+    "spotify_id": "0LSLM0zuWRkEYemF7JcfEE",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b10d0325d3f46b212091eaa"
+  },
+  "humannature|michaeljackson": {
+    "title": "Human Nature",
+    "artist": "Michael Jackson",
+    "spotify_id": "4cgjA7B4fJBHyB9Ya2bu0t",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0232a7d87248d1b75463483df5"
+  },
+  "underpressure|queenanddavidbowie": {
+    "title": "Under Pressure",
+    "artist": "Queen, David Bowie",
+    "spotify_id": "1mSClObliRtgPVT399COQH",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0270f9e1cf71793ee37d5e6730"
+  },
+  "rocketman|eltonjohn": {
+    "title": "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+    "artist": "Elton John",
+    "spotify_id": "3gdewACMIVMEWVbyb8O9sY",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023009007708ab5134936a58b3"
+  },
+  "lovesinneedoflovetoday|steviewonder": {
+    "title": "Love's In Need Of Love Today",
+    "artist": "Stevie Wonder",
+    "spotify_id": "39sdlCugrGBsoC4Flos0HO",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fee61bfec596bb6f5447c50"
+  },
+  "hallelujah|leonardcohen": {
+    "title": "Hallelujah",
+    "artist": "Leonard Cohen",
+    "spotify_id": "7yzbimr8WVyAtBX3Eg6UL9",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021324dce973eaebfe380d73a5"
+  },
+  "acrosstheuniverse|beatles": {
+    "title": "Across The Universe",
+    "artist": "The Beatles",
+    "spotify_id": "6DYZHESn6ymvgo0IAlc8RU",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026102e3d1d4c8bca8a84a3ace"
+  },
+  "redemptionsong|bobmarley": {
+    "title": "Redemption Song",
+    "artist": "Bob Marley & The Wailers",
+    "spotify_id": "26PwuMotZqcczKLHi4Htz3",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021c40418d1c37d727e8e91b04"
+  },
+  "achangeisgonnacome|samcooke": {
+    "title": "A Change Is Gonna Come",
+    "artist": "Sam Cooke",
+    "spotify_id": "0KOE1hat4SIer491XKk4Pa",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027329db55d8ec4e851b694aa1"
+  },
+  "acaseofyou|jonimitchell": {
+    "title": "A Case of You",
+    "artist": "Joni Mitchell",
+    "spotify_id": "7shVwhUdVbHpykOfbzvDc1",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e79dc1438d650f426b5e99a7"
+  },
+  "youvegotafriendinme|randynewman": {
+    "title": "You've Got a Friend in Me",
+    "artist": "Randy Newman",
+    "spotify_id": "2stkLJ0JNcXkIRDNF3ld6c",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e26f06f82a65f3ceb6c259c"
+  },
+  "thesoundofsilence|simonandgarfunkel": {
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "spotify_id": "1dIVISSoaaRVrdDJD3BdOk",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b366739186cd861837d028ab"
+  },
+  "thescientist|coldplay": {
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "spotify_id": "75JFxkI2RXiU7L9VXzMkle",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02de09e02aa7febf30b7c02d82"
+  },
+  "starman|davidbowie": {
+    "title": "Starman",
+    "artist": "David Bowie",
+    "spotify_id": "0pQskrTITgmCMyr85tb9qq",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c41f4e1133b0e6c5fcf58680"
+  },
+  "robotrock|daftpunk": {
+    "title": "Robot Rock",
+    "artist": "Daft Punk",
+    "spotify_id": "7LL40F6YdZgeiQ6en1c7Lk",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ed719bad67261c7bf090c70"
+  },
+  "galaxysong|ericidle": {
+    "title": "Galaxy Song",
+    "artist": "Monty Python",
+    "spotify_id": "7EXHojZmtTHEfnESp32D7N",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d99740d6aa69757950d2c385",
+    "aliases": [
+      "thegalaxysong|montypython"
+    ]
+  },
+  "prideinthenameoflove|u2": {
+    "title": "Pride (In The Name Of Love)",
+    "artist": "U2",
+    "spotify_id": "4Jdr7BkpqkkUwl2pFR0yVj",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fb32e8b64c0ef9467bec4f09"
+  },
+  "peoplearestrange|doors": {
+    "title": "People Are Strange",
+    "artist": "The Doors",
+    "spotify_id": "1Jmqubf9kGkWeYQXQKImL5",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bf2970ff212e11093844fbea"
+  },
+  "oneday|matisyahu": {
+    "title": "One Day",
+    "artist": "Matisyahu",
+    "spotify_id": "0nCZDQrlWA149QdGTdlsFU",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02016cbbeb820e8c4e8f052abd"
+  },
+  "mississippigoddam|ninasimone": {
+    "title": "Mississippi Goddam",
+    "artist": "Nina Simone",
+    "spotify_id": "794gijoUiu8fuCugeCIwOl",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02558408b7586a2358a0a524a1"
+  },
+  "maps|yeahyeahyeahs": {
+    "title": "Maps",
+    "artist": "Yeah Yeah Yeahs",
+    "spotify_id": "0hDQV9X1Da5JrwhK8gu86p",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b1cb4ef0f096f9d66fc3dc6"
+  },
+  "hyperballad|bjork": {
+    "title": "Hyperballad",
+    "artist": "Björk",
+    "spotify_id": "2ZQf52T1upLogHjGTJu9ty",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027be0108c707ea9bb6aec7eae"
+  },
+  "hurt|johnnycash": {
+    "title": "Hurt",
+    "artist": "Johnny Cash",
+    "spotify_id": "28cnXtME493VX9NOw9cIUh",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f4f62da3d811b6501a69ffa"
+  },
+  "hotelcalifornia|eagles": {
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "spotify_id": "4GkOfUKUqDDgoeiov8Uqyi",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0241eb08284b8d4eea7777f0ff"
+  },
+  "help|beatles": {
+    "title": "Help!",
+    "artist": "The Beatles",
+    "spotify_id": "7DD7eSuYSC5xk2ArU62esN",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e3e3b64cea45265469d4cafa"
+  },
+  "gettingbetter|beatles": {
+    "title": "Getting Better",
+    "artist": "The Beatles",
+    "spotify_id": "3LtOmWpTXLhilL5odoKysR",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0234ef8f7d06cf2fc2146f420a"
+  },
+  "evil|interpol": {
+    "title": "Evil",
+    "artist": "Interpol",
+    "spotify_id": "4absiGHMelB8eH976ytjBj",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0257383649d25ab30a0bb5dfa0"
+  },
+  "everybodysfreetowearsunscreen|bazluhrmann": {
+    "title": "Everybody's Free (To Wear Sunscreen)",
+    "artist": "Baz Luhrmann",
+    "spotify_id": "2atI97Vte188J0ZfswEirl",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028755654444faf859ac179f4c"
+  },
+  "digitalwitness|stvincent": {
+    "title": "Digital Witness",
+    "artist": "St. Vincent",
+    "spotify_id": "5L16tlSHNt93RiiRiCc8ya",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027531a068d8126004a625e36f"
+  },
+  "clairdelune|claudedebussy": {
+    "title": "Clair de Lune",
+    "artist": "Claude Debussy, Moura Lympany",
+    "spotify_id": "51U7mvc4VeOIPQ4Jh4CSon",
+    "thumb_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2e24f80f7de105cc926fd84"
+  },
+  "chameleon|herbiehancock": {
+    "title": "Chameleon",
+    "artist": "Herbie Hancock",
+    "spotify_id": "4Ce66JznW8QbeyTdSzdGwR",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b170840d6fdbc754ba304058"
+  },
+  "alwayslookonthebrightsideoflife|montypython": {
+    "title": "Always Look On The Bright Side Of Life",
+    "artist": "Monty Python",
+    "spotify_id": "4DEcdqqKokU7UAE4wCGQEy",
+    "thumb_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a012346ea07d0b1d6fc22a87"
+  }
+}

@@ -1,16 +1,20 @@
+import { TrackingHead } from "@/components/TrackingHead";
 import "./globals.css";
 import Link from "next/link";
 import Image from "next/image";
-import { Fraunces, Inter } from "next/font/google";
+import { Source_Serif_4, Inter, Anton } from "next/font/google";
+import { UnlockPopup } from "@/components/Unlock";
 import type { Metadata } from "next";
 import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE, DEFAULT_OG_ALT } from "@/lib/seo";
 
-const display = Fraunces({
+// Source Serif 4: a sturdy reading serif. Its optical-size axis is left on auto, so small text
+// gets the low-contrast cut and only large headlines get the fine one.
+const display = Source_Serif_4({
   subsets: ["latin"],
   style: ["normal", "italic"],
   variable: "--font-display",
   display: "swap",
-  axes: ["SOFT", "WONK", "opsz"],
+  axes: ["opsz"],
 });
 const body = Inter({
   subsets: ["latin"],
@@ -18,6 +22,9 @@ const body = Inter({
   variable: "--font-body",
   display: "swap",
 });
+
+// Poster face for big single words and cover lines (the word wall, the unlock card).
+const poster = Anton({ subsets: ["latin"], weight: "400", variable: "--font-poster", display: "swap" });
 
 const DEFAULT_DESCRIPTION =
   "Frontier language models, run through Big 5, HEXACO, Dark Triad, Schwartz Values, learning styles, and other personality instruments. Open methodology, open data, open cost. By Anthony David Adams.";
@@ -57,17 +64,11 @@ export const metadata: Metadata = {
  * If either is unset, no tag is rendered. NEXT_PUBLIC_ prefix is required so they
  * reach the browser in Next.js.
  */
-const UMAMI_SRC = process.env.NEXT_PUBLIC_UMAMI_SRC;
-const UMAMI_WEBSITE_ID = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
-      {UMAMI_SRC && UMAMI_WEBSITE_ID ? (
-        <head>
-          <script defer src={UMAMI_SRC} data-website-id={UMAMI_WEBSITE_ID} />
-        </head>
-      ) : null}
+    <html lang="en" className={`${display.variable} ${body.variable} ${poster.variable}`}>
+      <TrackingHead />
       <body className="min-h-screen">
         <header className="border-b border-[var(--border)] bg-white">
           <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -82,7 +83,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               />
               <span
                 className="serif font-semibold tracking-tight text-xl group-hover:text-[var(--accent)]"
-                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
               >
                 Personality<span className="text-[var(--accent)] mx-0.5">·</span>Bench
               </span>
@@ -91,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/models" className="hover:text-[var(--accent)]">Models</Link>
               <Link href="/instruments" className="hover:text-[var(--accent)]">Instruments</Link>
               <Link href="/compare" className="hover:text-[var(--accent)]">Compare</Link>
+              <Link href="/open" className="hover:text-[var(--accent)]">Open-ended</Link>
               <Link href="/drift" className="hover:text-[var(--accent)]">Drift</Link>
               <Link href="/timeline" className="hover:text-[var(--accent)]">Timeline</Link>
               <Link href="/raw" className="hover:text-[var(--accent)]">Raw</Link>
@@ -101,6 +102,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </header>
         <main className="max-w-6xl mx-auto px-6 py-10">{children}</main>
+        <UnlockPopup />
         <footer className="border-t border-[var(--border)] mt-20 bg-[var(--paper)]">
           <div className="max-w-6xl mx-auto px-6 py-8">
             <div className="flex items-start gap-4">

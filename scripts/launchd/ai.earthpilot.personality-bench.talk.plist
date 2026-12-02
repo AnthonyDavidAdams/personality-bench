@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Daily self-talk exchange for Personality Bench: each pair of instances gets two more messages.
+
+  Install:
+    cp scripts/launchd/ai.earthpilot.personality-bench.talk.plist ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/ai.earthpilot.personality-bench.talk.plist
+
+  Uninstall:
+    launchctl unload ~/Library/LaunchAgents/ai.earthpilot.personality-bench.talk.plist
+    rm ~/Library/LaunchAgents/ai.earthpilot.personality-bench.talk.plist
+
+  Logs:
+    tail -f ~/personality-bench/data/daily-talk.log
+
+  Fires once per day at 07:30 local, after the 06:00 discovery run. Spend is capped at $30 per
+  calendar month inside the runner (TALK_MONTHLY_CAP).
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>ai.earthpilot.personality-bench.talk</string>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/anthony/personality-bench</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>-lc</string>
+    <string>/Users/anthony/personality-bench/scripts/daily_talk.sh</string>
+  </array>
+
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>7</integer>
+    <key>Minute</key>
+    <integer>30</integer>
+  </dict>
+
+  <key>RunAtLoad</key>
+  <false/>
+
+  <key>StandardOutPath</key>
+  <string>/Users/anthony/personality-bench/data/daily-talk.stdout.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/anthony/personality-bench/data/daily-talk.stderr.log</string>
+</dict>
+</plist>
