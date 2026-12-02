@@ -196,11 +196,15 @@ export interface ArtistStat {
   /** distinct models behind those picks */
   models: number;
   songs: string[];
+  /** cover art of the artist's most-picked song, linked to that song */
+  thumbUrl?: string | null;
+  spotifyUrl?: string;
+  topSong?: string;
 }
 
 /** Which artists the models keep coming back to, across the given playlists. First-billed artist only. */
 export function artistStats(lists: { entries: PlaylistEntry[] }[]): ArtistStat[] {
-  const by = new Map<string, { artist: string; picks: number; models: Set<string>; songs: Set<string> }>();
+  const by = new Map<string, { artist: string; picks: number; models: Set<string>; songs: Set<string>; top?: PlaylistEntry }>();
   for (const l of lists) {
     for (const e of l.entries) {
       const artist = e.artist.split(/,| feat\.| & (?!Garfunkel|The Wailers)/)[0].trim();
@@ -210,10 +214,11 @@ export function artistStats(lists: { entries: PlaylistEntry[] }[]): ArtistStat[]
       a.picks += e.models.length;
       for (const m of e.models) a.models.add(m.modelId);
       a.songs.add(e.title);
+      if (e.thumbUrl && (!a.top || e.models.length > a.top.models.length)) a.top = e;
     }
   }
   return [...by.values()]
-    .map((a) => ({ artist: a.artist, picks: a.picks, models: a.models.size, songs: [...a.songs] }))
+    .map((a) => ({ artist: a.artist, picks: a.picks, models: a.models.size, songs: [...a.songs], thumbUrl: a.top?.thumbUrl, spotifyUrl: a.top?.spotifyUrl, topSong: a.top?.title }))
     .sort((x, y) => y.picks - x.picks || y.songs.length - x.songs.length || x.artist.localeCompare(y.artist));
 }
 

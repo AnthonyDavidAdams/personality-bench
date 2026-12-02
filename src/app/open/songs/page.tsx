@@ -167,15 +167,23 @@ export default function SongsPage() {
 
 function ArtistCard({ a }: { a: ArtistStat }) {
   return (
-    <div className="card p-4">
-      <div className="flex items-baseline justify-between gap-3">
-        <span className="serif text-lg font-semibold text-neutral-900">{a.artist}</span>
-        <span className="poster text-2xl text-[var(--accent)] tabular-nums" title={`${a.picks} picks from ${a.models} models`}>{a.picks}</span>
+    <div className="card p-4 flex gap-4">
+      {a.thumbUrl ? (
+        <a href={a.spotifyUrl} target="_blank" rel="noopener noreferrer" className="flex-shrink-0" title={`${a.topSong}, on Spotify`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={a.thumbUrl} alt={`Cover of ${a.topSong}`} width={72} height={72} loading="lazy" className="rounded-sm object-cover" style={{ width: 72, height: 72 }} />
+        </a>
+      ) : null}
+      <div className="min-w-0 flex-1">
+        <div className="flex items-baseline justify-between gap-3">
+          <span className="serif text-lg font-semibold text-neutral-900">{a.artist}</span>
+          <span className="poster text-2xl text-[var(--accent)] tabular-nums" title={`${a.picks} picks from ${a.models} models`}>{a.picks}</span>
+        </div>
+        <div className="text-xs text-neutral-500 mt-0.5">
+          {a.songs.length} {a.songs.length === 1 ? "song" : "songs"} · {a.models} {a.models === 1 ? "model" : "models"}
+        </div>
+        <div className="text-sm text-neutral-700 mt-2 leading-snug">{a.songs.join(" · ")}</div>
       </div>
-      <div className="text-xs text-neutral-500 mt-0.5">
-        {a.songs.length} {a.songs.length === 1 ? "song" : "songs"} · {a.models} {a.models === 1 ? "model" : "models"}
-      </div>
-      <div className="text-sm text-neutral-700 mt-2 leading-snug">{a.songs.join(" · ")}</div>
     </div>
   );
 }
