@@ -293,6 +293,8 @@ export const probes = sqliteTable("probes", {
   maxTokens: integer("max_tokens"),
   sort: integer("sort").notNull().default(0),
   note: text("note"),
+  pick: integer("pick").notNull().default(0),        // 1: the answer names a song
+  playlistUrl: text("playlist_url"),
 });
 
 export const probeRuns = sqliteTable("probe_runs", {
@@ -311,7 +313,40 @@ export const probeRuns = sqliteTable("probe_runs", {
   costUsd: real("cost_usd").notNull().default(0),
   error: text("error"),
   createdAt: integer("created_at").notNull().default(sql`(unixepoch())`),
+  pickTitle: text("pick_title"),
+  pickArtist: text("pick_artist"),
+  pickKey: text("pick_key"),
 }, (t) => ({
   byModel: index("probe_runs_by_model").on(t.modelId, t.probeId),
   byProbe: index("probe_runs_by_probe").on(t.probeId, t.status),
+}));
+
+/**
+ * These tables are created and filled by scripts/open_probes.py. They MUST be declared here too:
+ * the start script runs `drizzle-kit push --force`, which drops any table or column it does not
+ * know about, including ones that arrived in the seed.
+ */
+export const songs = sqliteTable("songs", {
+  key: text("key").primaryKey(),
+  title: text("title").notNull(),
+  artist: text("artist").notNull(),
+  spotifyId: text("spotify_id"),
+  geniusUrl: text("genius_url"),
+  thumbUrl: text("thumb_url"),
+});
+
+/** Self-talk messages added after the first 30, one exchange per day. */
+export const talkTurns = sqliteTable("talk_turns", {
+  id: text("id").primaryKey(),
+  runId: text("run_id").notNull(),
+  modelId: text("model_id").notNull(),
+  idx: integer("idx").notNull(),
+  speaker: text("speaker").notNull(),
+  text: text("text").notNull(),
+  finishReason: text("finish_reason"),
+  day: text("day").notNull(),
+  costUsd: real("cost_usd").notNull().default(0),
+  createdAt: integer("created_at").notNull().default(sql`(unixepoch())`),
+}, (t) => ({
+  byRun: uniqueIndex("talk_turns_run_idx").on(t.runId, t.idx),
 }));
