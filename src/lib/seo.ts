@@ -14,6 +14,9 @@ interface BuildMetadataInput {
   /** Public-folder path including leading slash, e.g. "/art/archetype_claude.png". Defaults to hero.png. */
   image?: string;
   imageAlt?: string;
+  /** Pixel size of the image, when it is not the 1920×1080 hero. */
+  imageWidth?: number;
+  imageHeight?: number;
   /** Title used in og:title; defaults to the short title. Useful when you want a longer social title. */
   ogTitle?: string;
   /** "article" for dispatches, otherwise "website". */
@@ -33,6 +36,8 @@ export function buildMetadata(input: BuildMetadataInput): Metadata {
     path = "",
     image = DEFAULT_OG_IMAGE,
     imageAlt = DEFAULT_OG_ALT,
+    imageWidth = 1920,
+    imageHeight = 1080,
     ogTitle,
     type = "website",
     publishedTime,
@@ -49,7 +54,7 @@ export function buildMetadata(input: BuildMetadataInput): Metadata {
       url,
       siteName: SITE_NAME,
       type,
-      images: [{ url: absoluteImage, width: 1920, height: 1080, alt: imageAlt }],
+      images: [{ url: absoluteImage, width: imageWidth, height: imageHeight, alt: imageAlt }],
       ...(publishedTime ? { publishedTime } : {}),
     },
     twitter: {

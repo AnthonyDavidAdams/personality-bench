@@ -5,16 +5,21 @@ import { buildMetadata } from "@/lib/seo";
 import { colorForModel } from "@/components/RadarChart";
 import { SongLinks, SongThumb } from "@/components/SongLinks";
 import { OriginalSong } from "@/components/OriginalSong";
+import { sunoClips } from "@/lib/suno";
 import { listProbes, playlist, runsForProbe, bareQuestion, artistStats, type ArtistStat } from "@/lib/probes";
 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Playlists",
-  ogTitle: "The playlists the models made",
+  title: "Songs",
+  ogTitle: "52 AI models wrote the song humanity needs to hear",
   description:
-    "Every model was asked which song humanity most needs to hear, which song is most like itself, and which is most like us. These are the playlists, with every pick credited.",
+    "Each model wrote its own lyrics and described the sound. We recorded all of them. Plus the playlists: the song each model says humanity needs, the song most like itself, and the song most like us.",
   path: "/open/songs",
+  image: "/art/og-songs.jpg",
+  imageAlt: "A wall of cover art from songs written by AI models, under the words: 52 AI models wrote the song humanity needs.",
+  imageWidth: 1200,
+  imageHeight: 630,
 });
 
 export default function SongsPage() {
@@ -22,6 +27,9 @@ export default function SongsPage() {
   const lists = probes.filter((p) => p.pick).map((p) => ({ probe: p, ...playlist(p.id) })).filter((l) => l.entries.length > 0);
   const original = probes.find((p) => p.id === "song_original");
   const originals = original ? runsForProbe(original.id) : [];
+  // six covers for the feature card, spread across the labs
+  const withAudio = originals.map((r) => sunoClips(r.runId)[0]).filter(Boolean);
+  const wall = Array.from({ length: Math.min(6, withAudio.length) }, (_, i) => withAudio[Math.floor((i * withAudio.length) / 6)]);
   const favourites = artistStats(lists).filter((a) => a.picks > 1 || a.songs.length > 1).slice(0, 12);
 
   return (
@@ -34,13 +42,51 @@ export default function SongsPage() {
           One song per model goes on each playlist; where a model has been asked more than once, it is the song it
           names most often. The lists rebuild themselves whenever a new model is added.
         </p>
-        <nav className="flex flex-wrap gap-x-5 gap-y-1 text-sm mt-4">
-          {lists.map((l) => (
-            <a key={l.probe.id} href={`#${l.probe.id}`} className="text-[var(--link)] hover:underline">{l.probe.title}</a>
-          ))}
-          {originals.length > 0 ? <a href="#song_original" className="text-[var(--link)] hover:underline">Songs they wrote</a> : null}
-        </nav>
       </section>
+
+      <nav aria-label="Sections" className="space-y-3">
+        {originals.length > 0 ? (
+          <a href="#song_original" className="group block rounded-lg overflow-hidden bg-[#14110d] text-[#f6efe0] hover:ring-2 hover:ring-[var(--accent)]">
+            <div className="grid md:grid-cols-[1fr_auto] items-stretch">
+              <div className="p-6 md:p-8 flex flex-col justify-center">
+                <div className="text-xs uppercase tracking-[0.25em] text-[#f0a53a]">Start here</div>
+                <div className="poster text-4xl md:text-5xl leading-[1.05] uppercase mt-2">
+                  {originals.length} songs the models wrote, <span className="text-[#f0a53a]">recorded</span>
+                </div>
+                <p className="text-sm text-[#d9d0bd] mt-3 max-w-md">
+                  Each model wrote the lyrics and described how the song should sound. Every one is recorded, in two takes.
+                </p>
+                <span className="mt-5 inline-flex items-center gap-2 self-start rounded-full bg-[#f0a53a] text-[#14110d] text-sm font-semibold px-5 py-2.5 group-hover:bg-[#f6efe0]">
+                  <span aria-hidden>▶</span> Listen to the songs
+                </span>
+              </div>
+              <div className="grid grid-cols-6 md:grid-cols-3 md:w-[21rem]">
+                {wall.map((id) => (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img key={id} src={`https://cdn2.suno.ai/image_${id}.jpeg`} alt="" loading="lazy" className="aspect-square w-full object-cover" />
+                ))}
+              </div>
+            </div>
+          </a>
+        ) : null}
+        <div className="grid sm:grid-cols-3 gap-3">
+          {lists.map((l) => (
+            <a key={l.probe.id} href={`#${l.probe.id}`} className="card p-4 block hover:border-neutral-500">
+              <div className="grid grid-cols-4 gap-1">
+                {l.entries.filter((e) => e.thumbUrl).slice(0, 4).map((e) => (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img key={e.key} src={e.thumbUrl!} alt="" loading="lazy" className="aspect-square w-full object-cover rounded-sm" />
+                ))}
+              </div>
+              <div className="text-[11px] uppercase tracking-widest text-[var(--accent)] mt-3">Playlist · {l.entries.length} songs</div>
+              <div className="serif text-xl font-semibold text-neutral-900 leading-snug mt-0.5">{l.probe.title}</div>
+              <div className="text-sm text-neutral-600 mt-1">
+                Most picked: {l.entries[0].title}, {l.entries[0].artist} ({l.entries[0].models.length} of {l.models})
+              </div>
+            </a>
+          ))}
+        </div>
+      </nav>
 
       {favourites.length > 0 ? (
         <section id="artists" className="scroll-mt-6">
